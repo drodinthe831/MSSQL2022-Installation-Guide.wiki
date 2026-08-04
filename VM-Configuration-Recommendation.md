@@ -1,5 +1,3 @@
-# Standard VM Configuration
-
 The configuration recommendations are general guidelines to deploy an on-premise SQL Server High Availablility cluster.
 
 ## VM Base Configuration
