@@ -1,6 +1,6 @@
 The configuration recommendations are general guidelines to deploy an on-premise SQL Server High Availablility cluster.
 
-## VM Base Configuration
+## CPU and Memory
 A moderate database load configuration setup allow for NUMA (Non-Uniform Memory Access).
 1. CPU (Central Processing Unit)
    1. Two VM Sockets Minimum
