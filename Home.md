@@ -1,3 +1,27 @@
-Microsoft SQL2022 On-Premise Installation Guide
+# MSSQL 2022 Installation Guide
 
-[Standard VM Configuration](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/VM-Configuration)
+- [Home](https://github.com/USERNAME/REPOSITORY/wiki/Home)
+
+## Planning
+- [System Requirements](https://github.com/USERNAME/REPOSITORY/wiki/System-Requirements)
+- [Preinstallation Checklist](https://github.com/USERNAME/REPOSITORY/wiki/Preinstallation-Checklist)
+- [Architecture Overview](https://github.com/USERNAME/REPOSITORY/wiki/Architecture-Overview)
+
+## Installation
+- [Standalone Installation](https://github.com/USERNAME/REPOSITORY/wiki/Standalone-Installation)
+- [Feature Selection](https://github.com/USERNAME/REPOSITORY/wiki/Feature-Selection)
+- [Service Accounts](https://github.com/USERNAME/REPOSITORY/wiki/Service-Accounts)
+
+## High Availability
+- [Always On Availability Groups](https://github.com/USERNAME/REPOSITORY/wiki/Always-On-Availability-Groups)
+- [Failover Cluster Installation](https://github.com/USERNAME/REPOSITORY/wiki/Failover-Cluster-Installation)
+- [Availability Group Listener](https://github.com/USERNAME/REPOSITORY/wiki/Availability-Group-Listener)
+
+## Security
+- [SQL Server Hardening](https://github.com/USERNAME/REPOSITORY/wiki/SQL-Server-Hardening)
+- [STIG Compliance](https://github.com/USERNAME/REPOSITORY/wiki/STIG-Compliance)
+
+## Operations
+- [Backup and Recovery](https://github.com/USERNAME/REPOSITORY/wiki/Backup-and-Recovery)
+- [Monitoring](https://github.com/USERNAME/REPOSITORY/wiki/Monitoring)
+- [Troubleshooting](https://github.com/USERNAME/REPOSITORY/wiki/Troubleshooting)
