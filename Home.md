@@ -2,8 +2,8 @@
 
 - [Home](https://github.com/USERNAME/REPOSITORY/wiki/Home)
 
-## VM Configuration
-- [System Requirements](https://github.com/USERNAME/REPOSITORY/wiki/System-Requirements)
+## Server Configuration
+- [VM Configuration](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/VM-Configuration)
 - [Preinstallation Checklist](https://github.com/USERNAME/REPOSITORY/wiki/Preinstallation-Checklist)
 - [Architecture Overview](https://github.com/USERNAME/REPOSITORY/wiki/Architecture-Overview)
 
