@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/USERNAME/REPOSITORY/wiki/Home)
 
-## Planning
+## VM Configuration
 - [System Requirements](https://github.com/USERNAME/REPOSITORY/wiki/System-Requirements)
 - [Preinstallation Checklist](https://github.com/USERNAME/REPOSITORY/wiki/Preinstallation-Checklist)
 - [Architecture Overview](https://github.com/USERNAME/REPOSITORY/wiki/Architecture-Overview)
