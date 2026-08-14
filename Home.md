@@ -8,7 +8,7 @@
 - [User Accounts](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/User-Accounts)
 
 ## Installation
-- [Standalone Installation](https://github.com/USERNAME/REPOSITORY/wiki/Standalone-Installation)
+- [Interactive](https://github.com/USERNAME/REPOSITORY/wiki/Standalone-Installation)
 - [Feature Selection](https://github.com/USERNAME/REPOSITORY/wiki/Feature-Selection)
 - [Service Accounts](https://github.com/USERNAME/REPOSITORY/wiki/Service-Accounts)
 
