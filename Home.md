@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/USERNAME/REPOSITORY/wiki/Home)
 
-## Server Configuration
+## Server Preparation
 - [VM Configuration](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/VM-Configuration)
 - [Managed Service Accounts](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/Managed-Service-Account)
 - [User Accounts](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/User-Accounts)
