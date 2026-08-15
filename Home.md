@@ -6,7 +6,7 @@
 - [VM Configuration](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/VM-Configuration)
 - [Managed Service Accounts](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/Managed-Service-Account)
 - [User Accounts](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/User-Accounts)
-- [Service Accounts](https://github.com/USERNAME/REPOSITORY/wiki/Service-Accounts)
+- [Managed Service Accounts](https://github.com/drodinthe831/MSSQL2022-Installation-Guide/wiki/Managed-Service-Account)
 
 ## Installation
 - [Interactive](https://github.com/USERNAME/REPOSITORY/wiki/Standalone-Installation)
