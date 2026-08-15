@@ -11,4 +11,5 @@ Provision the following domain level service accounts to assign during installat
    1. DOMAIN \svc.sql.mssql.ssrs
 1. SQL Server Integration Services
    1. DOMAIN \svc.sql.mssql.ssis
-1. Add database administrators to the ‘SQLDBA’ AD Group
+
+> Naming Convention: type.category.app.name
