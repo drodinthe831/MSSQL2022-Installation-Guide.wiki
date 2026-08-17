@@ -1,4 +1,4 @@
-# MSSQL 2022 Installation Guide
+# MSSQL 2025 Installation Guide
 
 - [Home](https://github.com/USERNAME/REPOSITORY/wiki/Home)
 
