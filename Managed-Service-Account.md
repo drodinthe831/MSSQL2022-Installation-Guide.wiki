@@ -13,3 +13,4 @@ Provision the following domain level service accounts to assign during installat
    1. DOMAIN \svc.sql.mssql.ssis
 
 > Naming Convention: type.category.app.name
+> Set password not to expire. 
